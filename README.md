@@ -21,7 +21,14 @@
 - B.S. in Electrical &amp; Computer Engineering from **Rutgers University**, with minors in Computer Science and Military Science
 - New Jersey · English (native) and Arabic (fluent)
 
-## Featured project
+## Featured projects
+
+### [Gym Tracker](https://github.com/mdaoud1/gym-tracker) · Workout logger PWA · [Live demo](https://gym-tracker-ruddy-tau.vercel.app)
+
+A phone-first workout logger I use every day: log a set in 1–2 taps, with automatic PRs, a rest/active timer and progress charts. Built solo with Claude Code using a spec → tickets → implement workflow.
+
+- **What I built:** the product spec, data model and architecture (a pure domain layer ready to port to SwiftUI), driving Claude Code phase by phase with Matt Pocock's agent skills, reviewing every phase and testing on iPhone
+- **Stack:** React · TypeScript · Supabase (Postgres, RLS) · Tailwind · Vitest · Vercel
 
 ### [DrinkSync](https://github.com/mdaoud1/DrinkSync) · IEEE-published hydration tracker
 
