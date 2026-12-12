@@ -23,7 +23,7 @@
 
 ## Featured projects
 
-### [Gym Tracker](https://github.com/mdaoud1/gym-tracker) · Workout logger PWA · [Live demo](https://gym-tracker-ruddy-tau.vercel.app)
+### [Gym Tracker](https://github.com/mdaoud1/gym-tracker) · Workout logger PWA · [Live demo](https://gym-tracker-ruddy-tau.vercel.app/demo)
 
 A phone-first workout logger I use every day: log a set in 1–2 taps, with automatic PRs, a rest/active timer and progress charts. Built solo with Claude Code using a spec → tickets → implement workflow.
 
