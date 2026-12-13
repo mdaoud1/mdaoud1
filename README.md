@@ -30,19 +30,19 @@ A phone-first workout logger I use every day: log a set in 1–2 taps, with auto
 - **What I built:** the product spec, data model and architecture (a pure domain layer ready to port to SwiftUI), driving Claude Code phase by phase with Matt Pocock's agent skills, reviewing every phase and testing on iPhone
 - **Stack:** React · TypeScript · Supabase (Postgres, RLS) · Tailwind · Vitest · Vercel
 
-### [DrinkSync](https://github.com/mdaoud1/DrinkSync) · IEEE-published hydration tracker
-
-A low-cost smart coaster that detects every sip and sends it to an Android app. Built as my Rutgers ECE capstone and published at IEEE.
-
-- **What I built:** the Android UI, the gamification layer (streaks, achievements, milestone notifications) and the settings page
-- **Stack:** Kotlin · Jetpack Compose · Python · Raspberry Pi · Bluetooth
-
 ### [Summit](https://github.com/mdaoud1/Secure-Tenant-Portal) · Secure Tenant Portal
 
 A resident and property-manager portal for a 100+ unit rental portfolio, built by a student team for a real client (NMSU senior project).
 
 - **What I did:** project manager and forward-deployed engineer. I mentored the student developers, answered technical questions, helped organize their time, and served as the bridge between the client and the team, aligning expectations both ways
 - **Stack:** React · TypeScript · Express · PostgreSQL · Plaid
+
+### [DrinkSync](https://github.com/mdaoud1/DrinkSync) · IEEE-published hydration tracker
+
+A low-cost smart coaster that detects every sip and sends it to an Android app. Built as my Rutgers ECE capstone and published at IEEE.
+
+- **What I built:** the Android UI, the gamification layer (streaks, achievements, milestone notifications) and the settings page
+- **Stack:** Kotlin · Jetpack Compose · Python · Raspberry Pi · Bluetooth
 
 ## Tech stack
 
